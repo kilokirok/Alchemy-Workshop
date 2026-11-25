@@ -1,0 +1,1434 @@
+{
+  "version": "1.0",
+  "resources": [
+    {
+      "id": "green",
+      "displayName": "Verdant Herb",
+      "shortName": "Herb"
+    },
+    {
+      "id": "blue",
+      "displayName": "Azure Dew",
+      "shortName": "Dew"
+    },
+    {
+      "id": "purple",
+      "displayName": "Void Crystal",
+      "shortName": "Crystal"
+    },
+    {
+      "id": "red",
+      "displayName": "Crimson Essence",
+      "shortName": "Essence"
+    },
+    {
+      "id": "amber",
+      "displayName": "Golden Sulfur",
+      "shortName": "Sulfur"
+    }
+  ],
+  "setupByPlayers": [
+    {
+      "playerCount": 2,
+      "tokensPerColor": 4,
+      "wildTokens": 5,
+      "noblesCount": 3
+    },
+    {
+      "playerCount": 3,
+      "tokensPerColor": 5,
+      "wildTokens": 5,
+      "noblesCount": 4
+    },
+    {
+      "playerCount": 4,
+      "tokensPerColor": 7,
+      "wildTokens": 5,
+      "noblesCount": 5
+    }
+  ],
+  "cards": [
+    {
+      "id": "t1_green_01",
+      "name": "Moss Infusion",
+      "tier": 1,
+      "bonus": "green",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 3,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_green_02",
+      "name": "Mint Tincture",
+      "tier": 1,
+      "bonus": "green",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 2,
+        "purple": 1,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_green_03",
+      "name": "Clover Extract",
+      "tier": 1,
+      "bonus": "green",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 2,
+        "purple": 0,
+        "red": 2,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_green_04",
+      "name": "Fern Powder",
+      "tier": 1,
+      "bonus": "green",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 1,
+        "purple": 1,
+        "red": 1,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_green_05",
+      "name": "Sage Distillate",
+      "tier": 1,
+      "bonus": "green",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 2,
+        "purple": 1,
+        "red": 1,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_green_06",
+      "name": "Nettle Tonic",
+      "tier": 1,
+      "bonus": "green",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 2,
+        "red": 2,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_green_07",
+      "name": "Ivy Elixir",
+      "tier": 1,
+      "bonus": "green",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 3,
+        "purple": 0,
+        "red": 0,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_green_08",
+      "name": "Mandrake Sprout",
+      "tier": 1,
+      "bonus": "green",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 4,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_blue_01",
+      "name": "Morning Dew",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 3,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_blue_02",
+      "name": "Spring Essence",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 2,
+        "red": 1,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_blue_03",
+      "name": "Mist Vial",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 2,
+        "red": 0,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t1_blue_04",
+      "name": "Frost Drop",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 0,
+        "purple": 1,
+        "red": 1,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_blue_05",
+      "name": "Tide Tincture",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 0,
+        "purple": 2,
+        "red": 1,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_blue_06",
+      "name": "Rainwater Draught",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 0,
+        "purple": 0,
+        "red": 2,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t1_blue_07",
+      "name": "Glacier Tear",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 1,
+        "purple": 3,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_blue_08",
+      "name": "Moonlit Water",
+      "tier": 1,
+      "bonus": "blue",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 4,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_purple_01",
+      "name": "Amethyst Dust",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 3,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_purple_02",
+      "name": "Twilight Shard",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 2,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_purple_03",
+      "name": "Dusk Crystal",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 0,
+      "cost": {
+        "green": 2,
+        "blue": 0,
+        "purple": 0,
+        "red": 2,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_purple_04",
+      "name": "Shadow Salt",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 1,
+        "purple": 0,
+        "red": 1,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_purple_05",
+      "name": "Obsidian Flake",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 1,
+        "purple": 0,
+        "red": 2,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_purple_06",
+      "name": "Nightshade Gem",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 0,
+      "cost": {
+        "green": 2,
+        "blue": 1,
+        "purple": 0,
+        "red": 0,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t1_purple_07",
+      "name": "Ether Splinter",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 1,
+        "purple": 1,
+        "red": 3,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_purple_08",
+      "name": "Starlight Prism",
+      "tier": 1,
+      "bonus": "purple",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 4
+      }
+    },
+    {
+      "id": "t1_red_01",
+      "name": "Ember Spark",
+      "tier": 1,
+      "bonus": "red",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t1_red_02",
+      "name": "Cinnabar Dust",
+      "tier": 1,
+      "bonus": "red",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t1_red_03",
+      "name": "Ruby Drop",
+      "tier": 1,
+      "bonus": "red",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 2,
+        "purple": 0,
+        "red": 0,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t1_red_04",
+      "name": "Hearth Ash",
+      "tier": 1,
+      "bonus": "red",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 1,
+        "purple": 1,
+        "red": 0,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_red_05",
+      "name": "Magma Vial",
+      "tier": 1,
+      "bonus": "red",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 1,
+        "purple": 1,
+        "red": 0,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t1_red_06",
+      "name": "Scarlet Tincture",
+      "tier": 1,
+      "bonus": "red",
+      "points": 0,
+      "cost": {
+        "green": 2,
+        "blue": 2,
+        "purple": 1,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_red_07",
+      "name": "Flame Oil",
+      "tier": 1,
+      "bonus": "red",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 1,
+        "red": 1,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t1_red_08",
+      "name": "Dragon Scale",
+      "tier": 1,
+      "bonus": "red",
+      "points": 1,
+      "cost": {
+        "green": 4,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_amber_01",
+      "name": "Raw Sulfur",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 0,
+      "cost": {
+        "green": 3,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_amber_02",
+      "name": "Honeyed Resin",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 0,
+      "cost": {
+        "green": 2,
+        "blue": 1,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_amber_03",
+      "name": "Sunstone Grit",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 0,
+      "cost": {
+        "green": 2,
+        "blue": 0,
+        "purple": 2,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_amber_04",
+      "name": "Ochre Powder",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 0,
+      "cost": {
+        "green": 1,
+        "blue": 1,
+        "purple": 1,
+        "red": 1,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_amber_05",
+      "name": "Pyrite Shaving",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 0,
+      "cost": {
+        "green": 2,
+        "blue": 1,
+        "purple": 1,
+        "red": 1,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_amber_06",
+      "name": "Brimstone Chunk",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 0,
+      "cost": {
+        "green": 0,
+        "blue": 2,
+        "purple": 2,
+        "red": 1,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t1_amber_07",
+      "name": "Gilded Wax",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 0,
+      "cost": {
+        "green": 3,
+        "blue": 0,
+        "purple": 0,
+        "red": 1,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t1_amber_08",
+      "name": "Solar Nectar",
+      "tier": 1,
+      "bonus": "amber",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 4,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_green_01",
+      "name": "Emerald Panacea",
+      "tier": 2,
+      "bonus": "green",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 3,
+        "purple": 2,
+        "red": 2,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_green_02",
+      "name": "Sylvan Draught",
+      "tier": 2,
+      "bonus": "green",
+      "points": 1,
+      "cost": {
+        "green": 2,
+        "blue": 3,
+        "purple": 0,
+        "red": 0,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t2_green_03",
+      "name": "Alraune Root",
+      "tier": 2,
+      "bonus": "green",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 5,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_green_04",
+      "name": "Verdant Catalyst",
+      "tier": 2,
+      "bonus": "green",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 5,
+        "purple": 0,
+        "red": 3,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_green_05",
+      "name": "Forest Heart",
+      "tier": 2,
+      "bonus": "green",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 4,
+        "red": 2,
+        "amber": 1
+      }
+    },
+    {
+      "id": "t2_green_06",
+      "name": "Elixir of Vitality",
+      "tier": 2,
+      "bonus": "green",
+      "points": 3,
+      "cost": {
+        "green": 6,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_blue_01",
+      "name": "Sapphire Serum",
+      "tier": 2,
+      "bonus": "blue",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 3,
+        "red": 2,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t2_blue_02",
+      "name": "Abyssal Tonic",
+      "tier": 2,
+      "bonus": "blue",
+      "points": 1,
+      "cost": {
+        "green": 3,
+        "blue": 2,
+        "purple": 3,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_blue_03",
+      "name": "Tempest Flask",
+      "tier": 2,
+      "bonus": "blue",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 5,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_blue_04",
+      "name": "Liquid Starlight",
+      "tier": 2,
+      "bonus": "blue",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 5,
+        "red": 0,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t2_blue_05",
+      "name": "Frostfire Philter",
+      "tier": 2,
+      "bonus": "blue",
+      "points": 2,
+      "cost": {
+        "green": 1,
+        "blue": 0,
+        "purple": 0,
+        "red": 4,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t2_blue_06",
+      "name": "Aetherial Tide",
+      "tier": 2,
+      "bonus": "blue",
+      "points": 3,
+      "cost": {
+        "green": 0,
+        "blue": 6,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_purple_01",
+      "name": "Void Conduit",
+      "tier": 2,
+      "bonus": "purple",
+      "points": 1,
+      "cost": {
+        "green": 2,
+        "blue": 0,
+        "purple": 0,
+        "red": 3,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t2_purple_02",
+      "name": "Astral Lens",
+      "tier": 2,
+      "bonus": "purple",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 3,
+        "purple": 2,
+        "red": 3,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_purple_03",
+      "name": "Arcane Crystal",
+      "tier": 2,
+      "bonus": "purple",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 5
+      }
+    },
+    {
+      "id": "t2_purple_04",
+      "name": "Nebula Essence",
+      "tier": 2,
+      "bonus": "purple",
+      "points": 2,
+      "cost": {
+        "green": 3,
+        "blue": 0,
+        "purple": 0,
+        "red": 5,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_purple_05",
+      "name": "Eclipse Shard",
+      "tier": 2,
+      "bonus": "purple",
+      "points": 2,
+      "cost": {
+        "green": 2,
+        "blue": 1,
+        "purple": 0,
+        "red": 0,
+        "amber": 4
+      }
+    },
+    {
+      "id": "t2_purple_06",
+      "name": "Chrono Sand",
+      "tier": 2,
+      "bonus": "purple",
+      "points": 3,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 6,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_red_01",
+      "name": "Phoenix Tear",
+      "tier": 2,
+      "bonus": "red",
+      "points": 1,
+      "cost": {
+        "green": 2,
+        "blue": 2,
+        "purple": 0,
+        "red": 0,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t2_red_02",
+      "name": "Inferno Draught",
+      "tier": 2,
+      "bonus": "red",
+      "points": 1,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 3,
+        "red": 2,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t2_red_03",
+      "name": "Alkahest Flame",
+      "tier": 2,
+      "bonus": "red",
+      "points": 2,
+      "cost": {
+        "green": 5,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_red_04",
+      "name": "Volcanic Core",
+      "tier": 2,
+      "bonus": "red",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 3,
+        "purple": 0,
+        "red": 0,
+        "amber": 5
+      }
+    },
+    {
+      "id": "t2_red_05",
+      "name": "Crimson Catalyst",
+      "tier": 2,
+      "bonus": "red",
+      "points": 2,
+      "cost": {
+        "green": 4,
+        "blue": 2,
+        "purple": 1,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_red_06",
+      "name": "Salamander Oil",
+      "tier": 2,
+      "bonus": "red",
+      "points": 3,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 6,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_amber_01",
+      "name": "Aurelian Ingot",
+      "tier": 2,
+      "bonus": "amber",
+      "points": 1,
+      "cost": {
+        "green": 3,
+        "blue": 2,
+        "purple": 2,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_amber_02",
+      "name": "Sunfire Resin",
+      "tier": 2,
+      "bonus": "amber",
+      "points": 1,
+      "cost": {
+        "green": 3,
+        "blue": 0,
+        "purple": 0,
+        "red": 3,
+        "amber": 2
+      }
+    },
+    {
+      "id": "t2_amber_03",
+      "name": "Philosopher's Salt",
+      "tier": 2,
+      "bonus": "amber",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 5,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_amber_04",
+      "name": "Radiant Amalgam",
+      "tier": 2,
+      "bonus": "amber",
+      "points": 2,
+      "cost": {
+        "green": 5,
+        "blue": 0,
+        "purple": 3,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_amber_05",
+      "name": "Gilded Crucible",
+      "tier": 2,
+      "bonus": "amber",
+      "points": 2,
+      "cost": {
+        "green": 0,
+        "blue": 4,
+        "purple": 2,
+        "red": 1,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t2_amber_06",
+      "name": "Citrine Orb",
+      "tier": 2,
+      "bonus": "amber",
+      "points": 3,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 6
+      }
+    },
+    {
+      "id": "t3_green_01",
+      "name": "World Tree Sap",
+      "tier": 3,
+      "bonus": "green",
+      "points": 3,
+      "cost": {
+        "green": 0,
+        "blue": 5,
+        "purple": 3,
+        "red": 3,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t3_green_02",
+      "name": "Immortal Bloom",
+      "tier": 3,
+      "bonus": "green",
+      "points": 4,
+      "cost": {
+        "green": 0,
+        "blue": 7,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_green_03",
+      "name": "Sovereign Panacea",
+      "tier": 3,
+      "bonus": "green",
+      "points": 4,
+      "cost": {
+        "green": 3,
+        "blue": 6,
+        "purple": 3,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_green_04",
+      "name": "Gaia's Crucible",
+      "tier": 3,
+      "bonus": "green",
+      "points": 5,
+      "cost": {
+        "green": 3,
+        "blue": 7,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_blue_01",
+      "name": "Celestial Ocean",
+      "tier": 3,
+      "bonus": "blue",
+      "points": 3,
+      "cost": {
+        "green": 3,
+        "blue": 0,
+        "purple": 5,
+        "red": 3,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t3_blue_02",
+      "name": "Leviathan's Tear",
+      "tier": 3,
+      "bonus": "blue",
+      "points": 4,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 7,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_blue_03",
+      "name": "Astral Singularity",
+      "tier": 3,
+      "bonus": "blue",
+      "points": 4,
+      "cost": {
+        "green": 0,
+        "blue": 3,
+        "purple": 6,
+        "red": 3,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_blue_04",
+      "name": "Eternal Frost",
+      "tier": 3,
+      "bonus": "blue",
+      "points": 5,
+      "cost": {
+        "green": 0,
+        "blue": 3,
+        "purple": 7,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_purple_01",
+      "name": "Cosmic Prism",
+      "tier": 3,
+      "bonus": "purple",
+      "points": 3,
+      "cost": {
+        "green": 3,
+        "blue": 3,
+        "purple": 0,
+        "red": 5,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t3_purple_02",
+      "name": "Rift Stone",
+      "tier": 3,
+      "bonus": "purple",
+      "points": 4,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 7,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_purple_03",
+      "name": "Crown of Aether",
+      "tier": 3,
+      "bonus": "purple",
+      "points": 4,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 3,
+        "red": 6,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t3_purple_04",
+      "name": "Singularity Gem",
+      "tier": 3,
+      "bonus": "purple",
+      "points": 5,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 3,
+        "red": 7,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_red_01",
+      "name": "Heart of Ignis",
+      "tier": 3,
+      "bonus": "red",
+      "points": 3,
+      "cost": {
+        "green": 3,
+        "blue": 3,
+        "purple": 3,
+        "red": 0,
+        "amber": 5
+      }
+    },
+    {
+      "id": "t3_red_02",
+      "name": "Solar Flare Core",
+      "tier": 3,
+      "bonus": "red",
+      "points": 4,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 7
+      }
+    },
+    {
+      "id": "t3_red_03",
+      "name": "Dragonfire Stone",
+      "tier": 3,
+      "bonus": "red",
+      "points": 4,
+      "cost": {
+        "green": 3,
+        "blue": 0,
+        "purple": 0,
+        "red": 3,
+        "amber": 6
+      }
+    },
+    {
+      "id": "t3_red_04",
+      "name": "Magnum Opus Flame",
+      "tier": 3,
+      "bonus": "red",
+      "points": 5,
+      "cost": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 3,
+        "amber": 7
+      }
+    },
+    {
+      "id": "t3_amber_01",
+      "name": "Philosopher's Stone",
+      "tier": 3,
+      "bonus": "amber",
+      "points": 3,
+      "cost": {
+        "green": 5,
+        "blue": 3,
+        "purple": 3,
+        "red": 3,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_amber_02",
+      "name": "Crown of Helios",
+      "tier": 3,
+      "bonus": "amber",
+      "points": 4,
+      "cost": {
+        "green": 7,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "t3_amber_03",
+      "name": "Eternal Gold",
+      "tier": 3,
+      "bonus": "amber",
+      "points": 4,
+      "cost": {
+        "green": 6,
+        "blue": 3,
+        "purple": 0,
+        "red": 0,
+        "amber": 3
+      }
+    },
+    {
+      "id": "t3_amber_04",
+      "name": "Grand Transmuter",
+      "tier": 3,
+      "bonus": "amber",
+      "points": 5,
+      "cost": {
+        "green": 7,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 3
+      }
+    }
+  ],
+  "nobles": [
+    {
+      "id": "noble_01",
+      "name": "Moon Priestess",
+      "points": 3,
+      "requirements": {
+        "green": 4,
+        "blue": 4,
+        "purple": 0,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "noble_02",
+      "name": "Grand Archmage",
+      "points": 3,
+      "requirements": {
+        "green": 0,
+        "blue": 4,
+        "purple": 4,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "noble_03",
+      "name": "Flame Lord",
+      "points": 3,
+      "requirements": {
+        "green": 0,
+        "blue": 0,
+        "purple": 4,
+        "red": 4,
+        "amber": 0
+      }
+    },
+    {
+      "id": "noble_04",
+      "name": "Royal Patron",
+      "points": 3,
+      "requirements": {
+        "green": 0,
+        "blue": 0,
+        "purple": 0,
+        "red": 4,
+        "amber": 4
+      }
+    },
+    {
+      "id": "noble_05",
+      "name": "Master Herbalist",
+      "points": 3,
+      "requirements": {
+        "green": 4,
+        "blue": 0,
+        "purple": 0,
+        "red": 0,
+        "amber": 4
+      }
+    },
+    {
+      "id": "noble_06",
+      "name": "Guild Chancellor",
+      "points": 3,
+      "requirements": {
+        "green": 3,
+        "blue": 3,
+        "purple": 3,
+        "red": 0,
+        "amber": 0
+      }
+    },
+    {
+      "id": "noble_07",
+      "name": "Astral Sage",
+      "points": 3,
+      "requirements": {
+        "green": 0,
+        "blue": 3,
+        "purple": 3,
+        "red": 3,
+        "amber": 0
+      }
+    },
+    {
+      "id": "noble_08",
+      "name": "Crimson Alchemist",
+      "points": 3,
+      "requirements": {
+        "green": 0,
+        "blue": 0,
+        "purple": 3,
+        "red": 3,
+        "amber": 3
+      }
+    },
+    {
+      "id": "noble_09",
+      "name": "Gilded Sovereign",
+      "points": 3,
+      "requirements": {
+        "green": 3,
+        "blue": 0,
+        "purple": 0,
+        "red": 3,
+        "amber": 3
+      }
+    },
+    {
+      "id": "noble_10",
+      "name": "Emerald Oracle",
+      "points": 3,
+      "requirements": {
+        "green": 3,
+        "blue": 3,
+        "purple": 0,
+        "red": 0,
+        "amber": 3
+      }
+    }
+  ]
+}
