@@ -28,7 +28,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y brotli
-          find "Alchemy Workshop Web/Build" -name "*.br" -exec brotli -df {} +
+          find "Alchemy Workshop Web/Build" -name "*.br" -exec sh -c 'for f; do brotli -df "$f" -o "${f%.br}" && rm -f "$f"; done' _ {} +
+          sed -i 's/\.data\.br"/\.data"/g; s/\.framework\.js\.br"/\.framework\.js"/g; s/\.wasm\.br"/\.wasm"/g' "Alchemy Workshop Web/index.html"
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
